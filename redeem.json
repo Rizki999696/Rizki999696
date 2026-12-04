@@ -1,0 +1,50 @@
+{
+  "F68DCA59": {
+    "credits": 10,
+    "maxUses": 6,
+    "uses": 1,
+    "usedBy": [
+      8559470276
+    ],
+    "createdBy": 8559470276,
+    "createdAt": "2026-10-25T19:30:38.826Z"
+  },
+  "YR3UPYFL": {
+    "credits": 900000,
+    "maxUses": 1,
+    "uses": 0,
+    "usedBy": [],
+    "createdBy": 8559470276,
+    "createdAt": "2026-10-25T19:47:22.930Z"
+  },
+  "SGMPRTWS": {
+    "credits": 20900000000000000,
+    "maxUses": 5,
+    "uses": 1,
+    "usedBy": [
+      8559470276
+    ],
+    "createdBy": 8559470276,
+    "createdAt": "2026-10-25T20:05:20.462Z"
+  },
+  "AWXW2DKQ": {
+    "credits": 1e+77,
+    "maxUses": 3,
+    "uses": 1,
+    "usedBy": [
+      8559470276
+    ],
+    "createdBy": 8559470276,
+    "createdAt": "2026-10-25T20:06:47.184Z"
+  },
+  "SRK8NML7": {
+    "credits": 99999,
+    "maxUses": 1,
+    "uses": 1,
+    "usedBy": [
+      7912109745
+    ],
+    "createdBy": 7912109745,
+    "createdAt": "2026-10-25T20:33:34.859Z"
+  }
+}
