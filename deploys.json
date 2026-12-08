@@ -110,5 +110,12 @@
     "domain": "https://t.me/channel404official",
     "oldDomain": "https://t.me",
     "at": "2026-10-25T21:56:39.284Z"
+  },
+  {
+    "userId": 8911498646,
+    "type": "mod_domain",
+    "domain": "http://kenpanel.ryuuuprvt.my.id:2636",
+    "oldDomain": "http://node2.zyrostore.id:3024",
+    "at": "2026-12-08T13:57:23.597Z"
   }
 ]
