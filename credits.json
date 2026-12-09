@@ -390,8 +390,14 @@
     "refConfirmed": false
   },
   "7555508514": {
-    "credits": 5,
+    "credits": 4,
     "joinedAt": "2026-12-09T07:32:32.619Z",
+    "refBy": null,
+    "refConfirmed": false
+  },
+  "7808049522": {
+    "credits": 5,
+    "joinedAt": "2026-12-09T07:59:42.706Z",
     "refBy": null,
     "refConfirmed": false
   }
