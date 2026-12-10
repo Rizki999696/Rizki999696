@@ -3,6 +3,27 @@
     "userId": 8723495300,
     "userName": "⌗04 HydraForce Official ID| 𝐎𝐧𝐞𝟔𝟔#𝐁𝐨𝐲𝐬 ༒ #OCT ༒ 𝒇𝒐𝒓𝒕𝒘𝒚𝒏𝒕𝒚 #TOR$",
     "project": "ART UPDATE.zip",
+    "mode": "🐞 Debug Build • 🧩 NATIVE",
+    "status": "failed",
+    "duration": 408,
+    "at": "2026-12-10T08:10:09.440Z",
+    "id": 1796890209441
+  },
+  {
+    "userId": 8723495300,
+    "userName": "⌗04 HydraForce Official ID| 𝐎𝐧𝐞𝟔𝟔#𝐁𝐨𝐲𝐬 ༒ #OCT ༒ 𝒇𝒐𝒓𝒕𝒘𝒚𝒏𝒕𝒚 #TOR$",
+    "project": "ART UPDATE.zip",
+    "mode": "🚀 Release Build • 🧩 NATIVE",
+    "status": "success",
+    "apkSize": "151.00",
+    "duration": 761,
+    "at": "2026-12-10T07:16:41.886Z",
+    "id": 1796887001886
+  },
+  {
+    "userId": 8723495300,
+    "userName": "⌗04 HydraForce Official ID| 𝐎𝐧𝐞𝟔𝟔#𝐁𝐨𝐲𝐬 ༒ #OCT ༒ 𝒇𝒐𝒓𝒕𝒘𝒚𝒏𝒕𝒚 #TOR$",
+    "project": "ART UPDATE.zip",
     "mode": "🐞 Debug Build • ⚡ KENCANG",
     "status": "failed",
     "duration": 659,
