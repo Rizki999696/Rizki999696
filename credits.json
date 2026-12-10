@@ -450,12 +450,10 @@
     "refConfirmed": false
   },
   "8962122329": {
-    "credits": 30,
+    "credits": 5,
     "joinedAt": "2026-12-09T13:28:54.989Z",
     "refBy": null,
-    "refConfirmed": false,
-    "freePanelNotified": true,
-    "freePanelClaimed": false
+    "refConfirmed": false
   },
   "6884427200": {
     "credits": 5,
@@ -469,58 +467,10 @@
     "refBy": null,
     "refConfirmed": false
   },
-  "7305593704": {
+  "8777611313": {
     "credits": 5,
-    "joinedAt": "2026-12-09T13:46:25.065Z",
-    "refBy": 8962122329,
-    "refConfirmed": true
-  },
-  "8891571752": {
-    "credits": 5,
-    "joinedAt": "2026-12-09T13:47:28.675Z",
-    "refBy": 8962122329,
-    "refConfirmed": true
-  },
-  "8101783023": {
-    "credits": 5,
-    "joinedAt": "2026-12-09T13:48:47.786Z",
-    "refBy": 8962122329,
-    "refConfirmed": true
-  },
-  "9066581191": {
-    "credits": 5,
-    "joinedAt": "2026-12-09T13:49:44.722Z",
-    "refBy": 8962122329,
-    "refConfirmed": true
-  },
-  "8303879160": {
-    "credits": 4,
-    "joinedAt": "2026-12-09T13:50:19.404Z",
-    "refBy": null,
-    "refConfirmed": false
-  },
-  "9236113016": {
-    "credits": 5,
-    "joinedAt": "2026-12-09T13:50:58.350Z",
-    "refBy": 8962122329,
-    "refConfirmed": false
-  },
-  "8762148519": {
-    "credits": 5,
-    "joinedAt": "2026-12-09T13:53:50.768Z",
-    "refBy": 8962122329,
-    "refConfirmed": false
-  },
-  "8626216467": {
-    "credits": 5,
-    "joinedAt": "2026-12-09T13:58:52.573Z",
-    "refBy": 8962122329,
-    "refConfirmed": true
-  },
-  "8346202713": {
-    "credits": 5,
-    "joinedAt": "2026-12-09T13:59:54.645Z",
-    "refBy": null,
+    "joinedAt": "2026-12-10T04:10:05.322Z",
+    "refBy": 7808049522,
     "refConfirmed": false
   }
 }
