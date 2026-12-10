@@ -2,6 +2,27 @@
   {
     "userId": 8339936279,
     "userName": "zuqyycio",
+    "project": "projekk (1).zip",
+    "mode": "🚀 Release Build • ⚡ KENCANG",
+    "status": "failed",
+    "duration": 307,
+    "at": "2026-12-10T12:16:46.378Z",
+    "id": 1796905006378
+  },
+  {
+    "userId": 8247809710,
+    "userName": "Zen #AllStar!",
+    "project": "icon_result_8247809710_1796902672174.zip",
+    "mode": "🚀 Release Build • 📱 LOW DEVICE",
+    "status": "success",
+    "apkSize": "49.89",
+    "duration": 316,
+    "at": "2026-12-10T12:09:11.320Z",
+    "id": 1796904551321
+  },
+  {
+    "userId": 8339936279,
+    "userName": "zuqyycio",
     "project": "Archive.zip",
     "mode": "🚀 Release Build • ⚡ KENCANG",
     "status": "failed",
