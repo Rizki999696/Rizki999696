@@ -630,8 +630,14 @@
     "refConfirmed": false
   },
   "7018747045": {
-    "credits": 3,
+    "credits": 1,
     "joinedAt": "2026-12-11T22:25:29.502Z",
+    "refBy": null,
+    "refConfirmed": false
+  },
+  "8942098784": {
+    "credits": 5,
+    "joinedAt": "2026-12-11T23:53:27.406Z",
     "refBy": null,
     "refConfirmed": false
   }
