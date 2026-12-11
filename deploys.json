@@ -138,5 +138,19 @@
     "domain": "https://ptero.zhaher.my.id:32015",
     "oldDomain": "http://private-one.jhonaleystore.id:2156",
     "at": "2026-12-11T06:07:44.629Z"
+  },
+  {
+    "userId": 8591004772,
+    "type": "mod_domain",
+    "domain": "https://youknowhamji.zhaher.my.id:2846",
+    "oldDomain": "http://alfa-store-officials.alfamarket2.my.id:3310",
+    "at": "2026-12-11T09:31:24.271Z"
+  },
+  {
+    "userId": 8591004772,
+    "type": "mod_domain",
+    "domain": "https://t.me/hanzzmgs",
+    "oldDomain": "https://t.me",
+    "at": "2026-12-11T09:37:42.121Z"
   }
 ]
