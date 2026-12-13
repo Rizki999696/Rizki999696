@@ -1,5 +1,25 @@
 [
   {
+    "userId": 8311948693,
+    "userName": "® {𝕱𝖆𝖗𝖟𝖟 𝖇𝖚𝖌™}ܓܓܛ°",
+    "project": "Base Lennox.zip",
+    "mode": "🐞 Debug Build • 📱 LOW DEVICE",
+    "status": "failed",
+    "duration": 581,
+    "at": "2026-12-13T11:12:42.631Z",
+    "id": 1797160362631
+  },
+  {
+    "userId": 8311948693,
+    "userName": "® {𝕱𝖆𝖗𝖟𝖟 𝖇𝖚𝖌™}ܓܓܛ°",
+    "project": "api lenox.zip",
+    "mode": "🐞 Debug Build • ⚡ KENCANG",
+    "status": "failed",
+    "duration": 51,
+    "at": "2026-12-13T11:01:11.596Z",
+    "id": 1797159671597
+  },
+  {
     "userId": 7663810522,
     "userName": "ᯓ𝑹𝑨𝒀𝑺𝑲𝑰𝑬 #𝐎𝐂𝐓",
     "project": "mod_domain_out_7663810522_1797152434686.zip",
