@@ -187,5 +187,12 @@
     "domain": "http://cp.zyrostore.id:3131",
     "oldDomain": "http://ballsukashera.r-cloud.my.id:2002",
     "at": "2026-12-13T03:41:36.359Z"
+  },
+  {
+    "userId": 7663810522,
+    "type": "mod_domain",
+    "domain": "https://node.nixx.ryuuuprvt.my.id:2012",
+    "oldDomain": "https://node.nixx.ryuuuprvt.my.id",
+    "at": "2026-12-13T05:53:11.585Z"
   }
 ]
