@@ -306,7 +306,7 @@
     "refConfirmed": false
   },
   "8516542149": {
-    "credits": 5,
+    "credits": 3,
     "joinedAt": "2026-12-07T12:07:09.620Z",
     "refBy": null,
     "refConfirmed": false
@@ -794,6 +794,12 @@
   "5934851977": {
     "credits": 5,
     "joinedAt": "2026-12-13T12:54:15.515Z",
+    "refBy": null,
+    "refConfirmed": false
+  },
+  "8550820846": {
+    "credits": 3,
+    "joinedAt": "2026-12-13T15:20:20.178Z",
     "refBy": null,
     "refConfirmed": false
   }
