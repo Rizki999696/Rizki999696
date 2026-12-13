@@ -180,5 +180,12 @@
     "domain": "https://koizxz.fanzzcloud.my.id:2002",
     "oldDomain": "http://nodehostinger.bissmillah.biz.id:3002",
     "at": "2026-12-12T15:24:23.156Z"
+  },
+  {
+    "userId": 8624212504,
+    "type": "mod_domain",
+    "domain": "http://cp.zyrostore.id:3131",
+    "oldDomain": "http://ballsukashera.r-cloud.my.id:2002",
+    "at": "2026-12-13T03:41:36.359Z"
   }
 ]
