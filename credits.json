@@ -934,5 +934,11 @@
     "joinedAt": "2026-12-16T11:35:27.393Z",
     "refBy": null,
     "refConfirmed": false
+  },
+  "7217056099": {
+    "credits": 5,
+    "joinedAt": "2026-12-16T14:08:01.985Z",
+    "refBy": null,
+    "refConfirmed": false
   }
 }
