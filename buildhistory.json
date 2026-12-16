@@ -1,5 +1,26 @@
 [
   {
+    "userId": 6964993963,
+    "userName": "that",
+    "project": "Base phising Genetic.zip",
+    "mode": "🚀 Release Build • 🧩 NATIVE",
+    "status": "failed",
+    "duration": 54,
+    "at": "2026-12-16T03:05:43.785Z",
+    "id": 1797390343785
+  },
+  {
+    "userId": 6964993963,
+    "userName": "that",
+    "project": "Base phising.zip",
+    "mode": "🚀 Release Build • 🧩 NATIVE",
+    "status": "success",
+    "apkSize": "22.93",
+    "duration": 204,
+    "at": "2026-12-16T02:55:06.036Z",
+    "id": 1797389706037
+  },
+  {
     "userId": 9164497211,
     "userName": "𝐕𝟺𝙻ׁׅ᥎ׁׅ𝚁𝙳𝙴 Jimz〢α𝐦̰𝐨̰𝗿ყყ",
     "project": "mod_domain_out_9164497211_1797350996654.zip",
