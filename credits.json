@@ -918,8 +918,14 @@
     "refConfirmed": false
   },
   "9021355064": {
-    "credits": 3,
+    "credits": 1,
     "joinedAt": "2026-12-16T07:32:06.682Z",
+    "refBy": null,
+    "refConfirmed": false
+  },
+  "8120243564": {
+    "credits": 5,
+    "joinedAt": "2026-12-16T09:27:59.845Z",
     "refBy": null,
     "refConfirmed": false
   }
