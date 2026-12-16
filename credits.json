@@ -852,7 +852,7 @@
     "refConfirmed": false
   },
   "9140184623": {
-    "credits": 5,
+    "credits": 3,
     "joinedAt": "2026-12-14T16:09:57.598Z",
     "refBy": null,
     "refConfirmed": false
@@ -906,9 +906,15 @@
     "refConfirmed": false
   },
   "6964993963": {
-    "credits": 5,
+    "credits": 1,
     "joinedAt": "2026-12-16T02:37:45.644Z",
     "refBy": null,
+    "refConfirmed": false
+  },
+  "9038691242": {
+    "credits": 5,
+    "joinedAt": "2026-12-16T03:14:15.193Z",
+    "refBy": 6964993963,
     "refConfirmed": false
   }
 }
