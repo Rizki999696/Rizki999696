@@ -1000,5 +1000,29 @@
     "joinedAt": "2026-12-17T08:41:36.191Z",
     "refBy": null,
     "refConfirmed": false
+  },
+  "9054167493": {
+    "credits": 5,
+    "joinedAt": "2026-12-17T13:05:12.861Z",
+    "refBy": null,
+    "refConfirmed": false
+  },
+  "9036423301": {
+    "credits": 5,
+    "joinedAt": "2026-12-17T13:08:32.802Z",
+    "refBy": null,
+    "refConfirmed": false
+  },
+  "8640022544": {
+    "credits": 5,
+    "joinedAt": "2026-12-17T13:10:54.869Z",
+    "refBy": null,
+    "refConfirmed": false
+  },
+  "8626882357": {
+    "credits": 5,
+    "joinedAt": "2026-12-17T13:13:28.828Z",
+    "refBy": null,
+    "refConfirmed": false
   }
 }
