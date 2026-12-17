@@ -4,6 +4,17 @@
     "userName": "ᯓ 𝒓𝒂𝒑𝒛𝒛 𝒐𝒇𝒇𝒊𝒄𝒊𝒂𝒍 (⩇⩇:⩇⩇) 𖤍",
     "project": "BASE AX4RD LIGHT.zip",
     "mode": "🚀 Release Build • 📱 LOW DEVICE",
+    "status": "success",
+    "apkSize": "61.77",
+    "duration": 762,
+    "at": "2026-12-16T23:56:21.612Z",
+    "id": 1797465381612
+  },
+  {
+    "userId": 8778032881,
+    "userName": "ᯓ 𝒓𝒂𝒑𝒛𝒛 𝒐𝒇𝒇𝒊𝒄𝒊𝒂𝒍 (⩇⩇:⩇⩇) 𖤍",
+    "project": "BASE AX4RD LIGHT.zip",
+    "mode": "🚀 Release Build • 📱 LOW DEVICE",
     "status": "failed",
     "duration": 358,
     "at": "2026-12-16T23:32:56.412Z",
