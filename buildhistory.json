@@ -1,5 +1,15 @@
 [
   {
+    "userId": 7172863327,
+    "userName": "Syx",
+    "project": "KYZE X",
+    "mode": "🌐 Web to APK",
+    "status": "failed",
+    "duration": 87,
+    "at": "2026-12-18T07:26:13.050Z",
+    "id": 1797578773051
+  },
+  {
     "userId": 9289284197,
     "userName": "MarvelShop",
     "project": "FIXED_POP_BUILD_FIX_V15.zip",
