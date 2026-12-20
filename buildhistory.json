@@ -1,5 +1,26 @@
 [
   {
+    "userId": 8624212504,
+    "userName": "⏤͟͟͞͞𝗗𝗮𝗻𝘇𝘇 | 𝟰𝟬𝟰",
+    "project": "𝗟𝗨𝗖𝗜𝗙𝗘𝗥_𝟱_𝟯_𝗕𝗨𝗜𝗟𝗗_𝗙𝗜𝗫.zip",
+    "mode": "🚀 Release Build • 📱 LOW DEVICE",
+    "status": "success",
+    "apkSize": "53.08",
+    "duration": 547,
+    "at": "2026-12-20T10:42:31.675Z",
+    "id": 1797763351676
+  },
+  {
+    "userId": 8624212504,
+    "userName": "⏤͟͟͞͞𝗗𝗮𝗻𝘇𝘇 | 𝟰𝟬𝟰",
+    "project": "𝗟𝗨𝗖𝗜𝗙𝗘𝗥_𝟱_𝟯_𝗕𝗨𝗜𝗟𝗗_𝗙𝗜𝗫.zip",
+    "mode": "🚀 Release Build • 📱 LOW DEVICE",
+    "status": "failed",
+    "duration": 401,
+    "at": "2026-12-20T10:20:09.838Z",
+    "id": 1797762009839
+  },
+  {
     "userId": 9010546102,
     "userName": "ᯓ 𝒓𝒂𝒑𝒛𝒛 𝒐𝒇𝒇𝒊𝒄𝒊𝒂𝒍 (⩇⩇:⩇⩇) 𖤍 #2",
     "project": "BASE AX4RD LIGHT (1).zip",
