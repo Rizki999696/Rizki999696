@@ -1,5 +1,25 @@
 [
   {
+    "userId": 8731242593,
+    "userName": "When yahhhhhhhhh",
+    "project": "mod_icon_out_8731242593_1797782732493.zip",
+    "mode": "🐞 Debug Build • 📱 LOW DEVICE",
+    "status": "failed",
+    "duration": 248,
+    "at": "2026-12-20T16:26:09.722Z",
+    "id": 1797783969723
+  },
+  {
+    "userId": 8731242593,
+    "userName": "When yahhhhhhhhh",
+    "project": "mod_icon_out_8731242593_1797782732493.zip",
+    "mode": "🚀 Release Build • 📱 LOW DEVICE",
+    "status": "failed",
+    "duration": 330,
+    "at": "2026-12-20T16:14:23.999Z",
+    "id": 1797783264001
+  },
+  {
     "userId": 9079213691,
     "userName": "t.me/XFinzTzy",
     "project": "mod_domain_out_9079213691_1797779510121.zip",
