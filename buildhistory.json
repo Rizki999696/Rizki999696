@@ -3,6 +3,17 @@
     "userId": 6964993963,
     "userName": "that",
     "project": "AZURAX VERSE BASE(1).zip",
+    "mode": "🐞 Debug Build • ⚡ KENCANG",
+    "status": "success",
+    "apkSize": "116.04",
+    "duration": 489,
+    "at": "2026-12-21T09:36:14.563Z",
+    "id": 1797845774564
+  },
+  {
+    "userId": 6964993963,
+    "userName": "that",
+    "project": "AZURAX VERSE BASE(1).zip",
     "mode": "🚀 Release Build • ⚡ KENCANG",
     "status": "success",
     "apkSize": "52.18",
