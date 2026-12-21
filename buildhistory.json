@@ -4,6 +4,16 @@
     "userName": "Shuaa",
     "project": "AMSYA SPACE.zip",
     "mode": "🚀 Release Build • 🧩 NATIVE",
+    "status": "failed",
+    "duration": 183,
+    "at": "2026-12-21T02:36:34.170Z",
+    "id": 1797820594170
+  },
+  {
+    "userId": 7320045921,
+    "userName": "Shuaa",
+    "project": "AMSYA SPACE.zip",
+    "mode": "🚀 Release Build • 🧩 NATIVE",
     "status": "success",
     "apkSize": "0.03",
     "duration": 168,
