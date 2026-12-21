@@ -2,6 +2,26 @@
   {
     "userId": 7172863327,
     "userName": "Syx",
+    "project": "VOIDX_EXECUTION_PREVIEW_BUILD_FIX.zip",
+    "mode": "🐞 Debug Build • 📱 LOW DEVICE",
+    "status": "failed",
+    "duration": 18,
+    "at": "2026-12-21T17:57:02.549Z",
+    "id": 1797875822549
+  },
+  {
+    "userId": 7172863327,
+    "userName": "Syx",
+    "project": "VOIDX_EXECUTION_PREVIEW_BUILD_FIX.zip",
+    "mode": "🐞 Debug Build • 📱 LOW DEVICE",
+    "status": "failed",
+    "duration": 477,
+    "at": "2026-12-21T17:51:04.939Z",
+    "id": 1797875464940
+  },
+  {
+    "userId": 7172863327,
+    "userName": "Syx",
     "project": "VOIDX_EXECUTION_PREVIEW.zip",
     "mode": "🚀 Release Build • 📱 LOW DEVICE",
     "status": "failed",
