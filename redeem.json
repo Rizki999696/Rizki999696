@@ -50,10 +50,8 @@
   "E83VMK9M": {
     "credits": 100,
     "maxUses": 100,
-    "uses": 1,
-    "usedBy": [
-      8539696568
-    ],
+    "uses": 0,
+    "usedBy": [],
     "createdBy": 8723495300,
     "createdAt": "2026-12-17T08:36:37.539Z"
   }
