@@ -582,7 +582,7 @@
     "refConfirmed": false
   },
   "8198249228": {
-    "credits": 100,
+    "credits": 0,
     "joinedAt": "2026-12-11T10:07:14.767Z",
     "refBy": null,
     "refConfirmed": false
@@ -1025,39 +1025,15 @@
     "refBy": null,
     "refConfirmed": false
   },
-  "8609995922": {
-    "credits": 7,
-    "joinedAt": "2026-12-26T16:06:23.833Z",
+  "9047959704": {
+    "credits": 5,
+    "joinedAt": "2026-12-30T08:45:04.841Z",
     "refBy": null,
     "refConfirmed": false
   },
   "9158785507": {
     "credits": 5,
-    "joinedAt": "2026-12-26T16:06:24.698Z",
-    "refBy": null,
-    "refConfirmed": false
-  },
-  "8892573639": {
-    "credits": 9,
-    "joinedAt": "2026-12-26T16:06:25.446Z",
-    "refBy": null,
-    "refConfirmed": false
-  },
-  "9047959704": {
-    "credits": 5,
-    "joinedAt": "2026-12-26T16:06:25.454Z",
-    "refBy": null,
-    "refConfirmed": false
-  },
-  "9216961181": {
-    "credits": 5,
-    "joinedAt": "2026-12-27T07:49:18.193Z",
-    "refBy": null,
-    "refConfirmed": false
-  },
-  "8993486533": {
-    "credits": 4,
-    "joinedAt": "2026-12-27T21:45:34.758Z",
+    "joinedAt": "2026-12-30T08:45:04.848Z",
     "refBy": null,
     "refConfirmed": false
   }
