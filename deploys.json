@@ -229,5 +229,12 @@
     "domain": "http://panel.hostkita.xyz:20360",
     "oldDomain": "http://panel.hostkita.xyz:20360",
     "at": "2026-12-31T10:38:18.343Z"
+  },
+  {
+    "userId": 8731242593,
+    "type": "mod_domain",
+    "domain": "http://tempek.wanzzstore.my.id:2009",
+    "oldDomain": "http://beyy-adp-free.ikyhost.cloud:2850",
+    "at": "2027-01-02T10:51:15.314Z"
   }
 ]
