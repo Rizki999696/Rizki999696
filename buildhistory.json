@@ -2,6 +2,16 @@
   {
     "userId": 5603685056,
     "userName": "PREDIK A1 C BIO",
+    "project": "PAKETAN BASE NEXUS CRASH.zip",
+    "mode": "🐞 Debug Build • ⚡ KENCANG",
+    "status": "failed",
+    "duration": 154,
+    "at": "2027-01-02T09:09:53.670Z",
+    "id": 1798880993671
+  },
+  {
+    "userId": 5603685056,
+    "userName": "PREDIK A1 C BIO",
     "project": "BASE GLD-XRAT.zip",
     "mode": "🐞 Debug Build • ⚡ KENCANG",
     "status": "failed",
